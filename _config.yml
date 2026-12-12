@@ -1,4 +1,0 @@
-exclude:
-  - "*.md"
-  - "visual/*.md"
-  - "*.pptx"
