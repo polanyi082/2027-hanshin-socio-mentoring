@@ -1,0 +1,13 @@
+# Orbital Ledger
+
+*A visual philosophy of recurrence, passage, and the quiet geometry of exchange.*
+
+Orbital Ledger treats every human encounter as a measurable orbit. Nothing is decorated; everything is recorded. The world is rendered as a patient field of perfect circles and small, equal points, arranged on a strict grid as though a surveyor had spent a lifetime verifying each coordinate. The beauty is in the system itself: a rhythm of repeated forms that rewards the viewer who stays long enough to notice that one path, and only one, has been traced through the many. This is a work of meticulous craft, the product of deep expertise and countless hours of calibration, where every radius, interval, and margin has been tested against its neighbours until nothing can be moved.
+
+Space is held in reverence. Generous negative space surrounds a dense, ordered core, so the eye moves from silence to accumulation and back again. Form is limited to the circle, the dot, and the hairline; each is drawn with absolute precision, at a scale that feels both microscopic and cosmic. Repetition builds meaning slowly: fifteen identical cells, each carrying the same small constellation, become a language through sheer patient insistence. The composition balances on an invisible axis, with weight resting low and quiet, painstakingly adjusted until stillness appears effortless.
+
+Color is a closed system of four voices: a deep, ink-like violet field; luminous pale mist for the many; a single warm amber for the one that matters; and a muted slate for the scaffolding. Amber is used once, as a thread, never as a flood. The restraint is the point. The palette feels intentional and cohesive because it was refined through master-level discipline, until no tone could be removed without loss.
+
+Typography is whispered. Tiny, light-weight labels sit at the margins like annotations in a scientific atlas, and a single quiet phrase anchors the whole. Text never explains; it only names what form has already shown. Every glyph is set with the care of a typographer who has worked at the highest level of the field, spaced and aligned to the grid, never crowding the circles and never touching the edge.
+
+The finished piece should feel like a plate from an imaginary discipline: an analytical diagram of something deeply human, proving that the ephemeral can be mapped through attention. It must read as museum-grade, flawless in alignment, with nothing overlapping and every element contained with deliberate margins. The final surface carries the unmistakable sense of a master having labored over it, and then stopped exactly when nothing more was needed.
